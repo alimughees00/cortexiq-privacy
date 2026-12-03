@@ -1,2 +1,2 @@
 # cortexiq-privacy
-The privacy policy page for Cortext IQ app.
+The privacy policy page for the CortexIQ app.
